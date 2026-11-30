@@ -20,5 +20,11 @@
   "homepage": "https://github.com/s-and-ai-ru-4/learning-area#readme",
   "devDependencies": {
     "playwright": "^1.65.1"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "playwright-core": "^1.65.1"
   }
 }
